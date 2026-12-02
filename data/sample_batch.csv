@@ -1,0 +1,9 @@
+applicant_id,cgpa,entrance_percentile,english_score,internships,research_papers,extracurricular_score,sop_rating,lor_rating,program,university_tier,application_round,scholarship_requested
+NEW001,9.1,94.5,112.0,2,1,4,4.5,4.0,Data Science,Tier 1,Early,No
+NEW002,7.4,68.0,98.0,1,0,3,3.0,3.5,Mechanical Engineering,Tier 2,Regular,Yes
+NEW003,6.6,52.0,91.0,0,0,2,2.5,3.0,Computer Science,Tier 3,Late,No
+NEW004,8.7,88.0,108.0,1,2,3,4.0,4.5,Electrical Engineering,Tier 1,Regular,Yes
+NEW005,82.0,75.0,101.0,2,0,4,3.5,3.5,Business Analytics,Tier 2,Early,No
+NEW006,7.9,71.0,,0,0,2,3.0,3.0,Aerospace,Tier 3,Regular,No
+NEW007,9.4,97.0,115.0,3,3,5,5.0,5.0,Computer Science,Tier 1,Late,Yes
+NEW008,6.9,61.0,96.0,1,0,3,3.0,2.5,Mechanical Engineering,Tier 2,Regular,No
